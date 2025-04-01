@@ -20,6 +20,10 @@ html {
 	);
 }
 
+a {
+	color: blue;
+}
+
 #header {
 	display: flex;
 	flex-direction: column;

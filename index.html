@@ -4,6 +4,11 @@
 	function revealText(buttonId) {
 		if (buttonId === "emptysite") {
 			document.getElementById("emptysite-answer").innerHTML = "because im too lazy.";
+		} else if (buttonId === "bgcolour") {
+			document.getElementById("bgcolour-answer").innerHTML = "this goofy rainbow took 15 lines of code please be nice";
+		} else if (buttonId === "where404") {
+			let hyperlink = "/error";
+			document.getElementById("where404-answer").innerHTML = "alright fine click <a href=" + hyperlink + "> here</a>";
 		}
 	}
 </script>
@@ -14,14 +19,23 @@
 	</head>
 	<body>
 		<div id="header">
-			<h3>hello gang.</h3>
+			<h2>hello gang.</h2>
 			<p>dis my webpage.</p>
 			<p>no there is nothing here yet.</p>
 		</div>
 		<div id="questions">
+			<h2>q&a section</h2>
 			<p>why is there nothing on this site</p>
 			<button class="reveal" id="emptysite" onclick="revealText(this.id);">click me for answer</button>
 			<p id="emptysite-answer"></p>
+
+			<p>why is the background a goofy rainbow?</p>
+			<button class="reveal" id="bgcolour" onclick="revealText(this.id);">click me for answer</button>
+			<p id="bgcolour-answer"></p>
+
+			<p>where is the error page i am too lazy to change the address but i want to see michael</p>
+			<button class="reveal" id="where404" onclick="revealText(this.id);">click me for answer</button>
+			<p id="where404-answer"></p>
 		</div>
 	</body>
 </html>
