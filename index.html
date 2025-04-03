@@ -48,24 +48,47 @@
 		<title>hello world!</title>
 	</head>
 	<body>
-		<div id="header">
-			<h2>hello gang.</h2>
-			<p>dis my webpage.</p>
-			<p>no there is nothing here yet.</p>
+		<div>
+			<div id="header">
+				<h2>hello gang.</h2>
+				<p>dis my webpage.</p>
+				<p>no there is nothing here yet.</p>
+			</div>
 		</div>
-		<div id="questions">
-			<h2>q&a section</h2>
-			<u><p>why is there nothing on this site</p></u>
-			<button class="reveal" id="emptysite" onclick="revealText(this.id);">click me for answer</button>
-			<p id="emptysite-answer"></p>
+		<div class="border">
+			<div id="questions">
+				<h2>q&a section</h2>
+				<u><p>why is there nothing on this site</p></u>
+				<button class="reveal" id="emptysite" onclick="revealText(this.id);">click me for answer</button>
+				<p id="emptysite-answer"></p>
 
-			<u><p>why is the background a goofy rainbow?</p></u>
-			<button class="reveal" id="bgcolour" onclick="revealText(this.id);">click me for answer</button>
-			<p id="bgcolour-answer"></p>
+				<u><p>why is the background a goofy rainbow?</p></u>
+				<button class="reveal" id="bgcolour" onclick="revealText(this.id);">click me for answer</button>
+				<p id="bgcolour-answer"></p>
 
-			<u><p>where is the error page i am too lazy to change the address but i want to see michael</p></u>
-			<button class="reveal" id="where404" onclick="revealText(this.id);">click me for answer</button>
-			<p id="where404-answer"></p>
+				<u><p>where is the error page i am too lazy to change the address but i want to see michael</p></u>
+				<button class="reveal" id="where404" onclick="revealText(this.id);">click me for answer</button>
+				<p id="where404-answer"></p>
+			</div>
+		</div>
+		<div class="border">
+			<div id="projects">
+				<h2>oh great donut what are you currently working on</h2>
+				<h3>crappy-nano</h3>
+				<p>remember when we had to use the nano text editor at some point?</p>
+				<ul>
+					<li>yes i decided to reinvent the wheel</li>
+					<li>yes i regret it</li>
+					<li>yes i am struggling trying to do it</li>
+				</ul>
+
+				<p>this is what i have so far:</p>
+				<video controls autoplay id="crappy-nano">
+					<source src="img/crappy-nano.mp4" type="video/mp4" />
+					yo the browser ure on is preventing this video from loading its not my fault
+				</video>
+			</div>
+			<p></p>
 		</div>
 	</body>
 </html>
