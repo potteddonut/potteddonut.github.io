@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="../styles/bouquet.css" />
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1" name="viewport" />
+		<title>for you</title>
+	</head>
+	<body>
+		<div id="snowfall" aria-hidden="true"></div>
+		<canvas id="bouquet" role="button" tabindex="0" aria-label="a slowly spinning ascii bouquet of pink roses, lilies, baby's breath and delphiniums. click it."></canvas>
+		<p id="caption" aria-live="polite"></p>
+		<!-- flower hover tooltip -->
+		<div id="flower-tooltip" class="flower-tooltip" aria-hidden="true" hidden></div>
+		<noscript><p id="nojs">this page needs javascript to grow flowers.</p></noscript>
+
+		<!-- pixel envelope modal -->
+		<div id="envelope-overlay" role="dialog" aria-modal="true" aria-labelledby="envelope-title" hidden>
+			<div class="envelope">
+				<h2 id="envelope-title" class="envelope-title">a letter for you</h2>
+				<p id="envelope-message" class="envelope-message">hey there!\n\nthis bouquet was made with code and a lot of patience.\nhope it made you smile :)</p>
+				<div class="envelope-buttons">
+					<button class="envelope-btn yes" id="envelope-yes">yes</button>
+					<button class="envelope-btn no" id="envelope-no">no</button>
+				</div>
+			</div>
+		</div>
+
+		<script src="../scripts/bouquet-model.js"></script>
+		<script src="../scripts/bouquet-render.js"></script>
+		<script src="../scripts/bouquet-interactions.js"></script>
+		<script src="../scripts/bouquet-snowfall.js"></script>
+		<script src="../scripts/bouquet-envelope.js"></script>
+	</body>
+</html>
