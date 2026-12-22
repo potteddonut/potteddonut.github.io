@@ -357,3 +357,4 @@ body::before {
 *:focus-visible { outline: 3px solid #f0f; outline-offset: 2px; box-shadow: 0 0 10px #f0f; }
 
 @media print { .animated-bg, .rainbow-border { animation: none !important; } .rainbow-text, .rainbow-title { -webkit-text-fill-color: #000; background: none; color: #000; } }
+/* force update */
