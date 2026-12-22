@@ -8,6 +8,57 @@ body {
 	font-family: "Courier New", Courier, monospace;
 }
 
+/* mobile: make bouquet brighter and more visible */
+@media (max-width: 768px) {
+	html, body {
+		background: #0a0a12; /* slightly lighter than pure black for better contrast */
+	}
+	
+	/* boost overall brightness on mobile */
+	#bouquet {
+		filter: brightness(1.35) contrast(1.15);
+	}
+	
+	/* make caption more visible on mobile */
+	#caption {
+		bottom: 6vh;
+		font-size: clamp(13px, 2.2vw, 20px);
+		text-shadow: 0 0 4px #000, 0 0 8px #000;
+	}
+	
+	/* larger tooltip for touch */
+	.flower-tooltip {
+		font-size: 14px;
+		padding: 12px 20px;
+		transform: scale(0.95) translateY(6px);
+	}
+	
+	.flower-tooltip.show {
+		transform: scale(1) translateY(0);
+	}
+	
+	/* envelope modal adjustments for mobile */
+	.envelope {
+		padding: 20px 24px;
+		min-width: 280px;
+		max-width: 92vw;
+	}
+	
+	.envelope-title {
+		font-size: 13px;
+	}
+	
+	.envelope-message {
+		font-size: 12px;
+		line-height: 1.7;
+	}
+	
+	.envelope-btn {
+		padding: 12px 24px;
+		font-size: 11px;
+	}
+}
+
 #bouquet {
 	position: fixed;
 	inset: 0;
