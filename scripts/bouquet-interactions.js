@@ -57,8 +57,10 @@
 		clearTimeout(captionTimer);
 		if (ms) captionTimer = setTimeout(() => caption.classList.remove("show"), ms);
 	};
-	// ---- flower tooltip ------------------------------------------------------
+
+	// ---- flower tooltip (tap on mobile, hover on desktop) -------------------
 	let tooltipTimer = null;
+	let isMobile = window.matchMedia("(max-width: 768px)").matches;
 
 	function showFlowerTooltip(clientX, clientY) {
 		if (!tooltip) return;
@@ -109,16 +111,33 @@
 		canvas.style.cursor = on ? "pointer" : "default";
 	}
 
+	// Desktop: hover-based tooltip
 	canvas.addEventListener("pointermove", (e) => {
+		if (isMobile) return; // skip on mobile, use tap events instead
 		setHover(B.hitTest(e.clientX, e.clientY));
 		showFlowerTooltip(e.clientX, e.clientY);
 	});
 	canvas.addEventListener("pointerleave", () => {
+		if (isMobile) return;
 		setHover(false);
 		hideFlowerTooltip();
 	});
+
+	// Mobile: tap on flower to show label
 	canvas.addEventListener("click", (e) => {
-		if (B.hitTest(e.clientX, e.clientY)) fire(e);
+		const hit = B.hitTest(e.clientX, e.clientY);
+		if (isMobile) {
+			const info = B.labelAt(e.clientX, e.clientY);
+			if (info && info.isFlower) {
+				// tapped on a flower - show tooltip
+				showFlowerTooltip(e.clientX, e.clientY);
+				return; // don't fire click action
+			} else {
+				// tapped outside flower (on background or non-flower) - hide tooltip
+				hideFlowerTooltip();
+			}
+		}
+		if (hit) fire(e);
 	});
 	canvas.addEventListener("keydown", (e) => {
 		if (e.key === "Enter" || e.key === " ") {
