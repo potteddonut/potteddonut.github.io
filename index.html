@@ -24,72 +24,443 @@
     ||======||
     ||      ||
 
-	please stop looking at the source code i know it is ugly
+    ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+    █  WELCOME TO MY HOMEPAGE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  █
+    █  BEST VIEWED IN INTERNET EXPLORER 6.0 AT 800x600 RESOLUTION  █
+    █  UNDER CONSTRUCTION SINCE 2003 🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧  █
+    █  YOU ARE VISITOR NUMBER: 1337  (totally real counter btw)   █
+    ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+    
+    please stop looking at the source code i know it is ugly
+    but also... you found the secret comment!!! congrats 🎉
 -->
 
 <!DOCTYPE html>
-<link rel="stylesheet" href="styles/index.css" />
-<script>
-	function revealText(buttonId) {
-		if (buttonId === "emptysite") {
-			document.getElementById("emptysite-answer").innerHTML = "because im too lazy.";
-		} else if (buttonId === "bgcolour") {
-			document.getElementById("bgcolour-answer").innerHTML = "this goofy rainbow took 15 lines of code please be nice";
-		} else if (buttonId === "where404") {
-			let hyperlink = "/error";
-			document.getElementById("where404-answer").innerHTML = "alright fine click <a href=" + hyperlink + "> here</a>";
-		}
-	}
-</script>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta content="width=device-width, initial-scale=1" name="viewport" />
-		<title>hello world!</title>
-	</head>
-	<body>
-		<div>
-			<div id="header">
-				<h2>hello gang.</h2>
-				<p>dis my webpage.</p>
-				<p>no there is nothing here yet.</p>
-			</div>
-		</div>
-		<div class="border">
-			<div id="questions">
-				<h2>q&a section</h2>
-				<u><p>why is there nothing on this site</p></u>
-				<button class="reveal" id="emptysite" onclick="revealText(this.id);">click me for answer</button>
-				<p id="emptysite-answer"></p>
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>🌈 potteddonut's RADICAL homepage 🌈</title>
+    <link rel="stylesheet" href="styles/index.css" />
+    <script>
+        function revealText(buttonId) {
+            if (buttonId === "emptysite") {
+                document.getElementById("emptysite-answer").innerHTML = "because im too lazy.";
+            } else if (buttonId === "bgcolour") {
+                document.getElementById("bgcolour-answer").innerHTML = "this goofy rainbow took 15 lines of code please be nice";
+            } else if (buttonId === "where404") {
+                let hyperlink = "/404.html";
+                document.getElementById("where404-answer").innerHTML = "alright fine click <a href=" + hyperlink + "> here</a>";
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const title = document.querySelector('.rainbow-title');
+            if (title) {
+                setInterval(() => {
+                    const hue = Math.random() * 360;
+                    title.style.textShadow = `0 0 10px hsl(${hue}, 100%, 50%), 0 0 20px hsl(${hue}, 100%, 50%), 0 0 30px hsl(${hue}, 100%, 50%)`;
+                }, 100);
+            }
+            document.addEventListener('mousemove', (e) => {
+                if (Math.random() < 0.3) {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'cursor-sparkle';
+                    sparkle.style.left = e.clientX + 'px';
+                    sparkle.style.top = e.clientY + 'px';
+                    sparkle.style.setProperty('--sparkle-color', `hsl(${Math.random() * 360}, 100%, 50%)`);
+                    document.body.appendChild(sparkle);
+                    setTimeout(() => sparkle.remove(), 800);
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <table class="full-width rainbow-border animated-bg" cellpadding="0" cellspacing="0">
+        <tr>
+            <td class="center" style="padding: 10px;">
+                <div class="marquee-text">
+                    🌟🌟🌟 WELCOME TO POTTEDDONUT'S HOMEPAGE 🌟🌟🌟 BEST VIEWED WITH YOUR EYES 🌟🌟🌟
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="center" style="padding: 5px;">
+                <div class="marquee-text-small">
+                    🚧 UNDER CONSTRUCTION 🚧 SINCE FOREVER 🚧 CHECK BACK NEVER 🚧
+                </div>
+            </td>
+        </tr>
+    </table>
 
-				<u><p>why is the background a goofy rainbow?</p></u>
-				<button class="reveal" id="bgcolour" onclick="revealText(this.id);">click me for answer</button>
-				<p id="bgcolour-answer"></p>
+    <table class="full-width nav-bar rainbow-border" cellpadding="5" cellspacing="0">
+        <tr>
+            <td class="center">
+                <a href="#header" class="nav-link">🏠 HOME</a>
+                <span class="divider"> | </span>
+                <a href="#questions" class="nav-link">❓ Q&A</a>
+                <span class="divider"> | </span>
+                <a href="#projects" class="nav-link">💻 PROJECTS</a>
+                <span class="divider"> | </span>
+                <a href="/404.html" class="nav-link">💥 ERROR PAGE</a>
+                <span class="divider"> | </span>
+                <a href="https://github.com/potteddonut" target="_blank" class="nav-link">🐙 GITHUB</a>
+            </td>
+        </tr>
+    </table>
 
-				<u><p>where is the error page i am too lazy to change the address but i want to see michael</p></u>
-				<button class="reveal" id="where404" onclick="revealText(this.id);">click me for answer</button>
-				<p id="where404-answer"></p>
-			</div>
-		</div>
-		<div class="border">
-			<div id="projects">
-				<h2>oh great donut what are you currently working on</h2>
-				<h3>crappy-nano</h3>
-				<p>remember when we had to use the nano text editor at some point?</p>
-				<ul>
-					<li>yes i decided to reinvent the wheel</li>
-					<li>yes i regret it</li>
-					<li>yes i am struggling trying to do it</li>
-				</ul>
+    <table class="full-width main-table" cellpadding="0" cellspacing="0">
+        <tr>
+            <td class="sidebar" valign="top">
+                <div class="sidebar-box rainbow-border animated-bg">
+                    <div class="sidebar-title">📊 STATS</div>
+                    <div class="counter-display">
+                        <span>VISITORS: </span><span id="visitor-count">1337</span>
+                    </div>
+                    <div class="counter-label">TODAY: <span>42</span></div>
+                    <div class="counter-label">THIS WEEK: <span>256</span></div>
+                    <div class="counter-label">TOTAL: <span>1337</span></div>
+                </div>
 
-				<p>this is what i have so far:</p>
-				<video controls autoplay loop id="crappy-nano">
-					<source src="img/crappy-nano.mp4" type="video/mp4" />
-					yo the browser ure on is preventing this video from loading its not my fault
-				</video>
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">👤 ABOUT ME</div>
+                    <div class="center" style="margin: 10px 0;">
+                        <div class="ascii-donut">
+                            <pre>
+      .--.
+     /    \
+    |  @@  |
+    |      |
+     \____/
+      🍩
+                            </pre>
+                        </div>
+                    </div>
+                    <p class="small-text">hi im donut</p>
+                    <p class="small-text">i write bad code</p>
+                    <p class="small-text">this site is cursed</p>
+                    <p class="small-text">🍩🍩🍩🍩🍩🍩🍩🍩</p>
+                </div>
 
-				<p>this project's github repository can be found <a target="_blank" href="https://github.com/potteddonut/crappy-nano">here</a>.<br /><em>you like spaghetti or somethin?</em></p>
-			</div>
-		</div>
-	</body>
+                <div class="sidebar-box rainbow-border animated-bg" style="margin-top: 15px;">
+                    <div class="sidebar-title">🎯 SPONSORS</div>
+                    <div style="max-height: 120px; overflow-y: auto;">
+                        <div class="fake-ad">🔥 CLICK HERE TO WIN A FREE IPOD 🔥</div>
+                        <div class="fake-ad">💀 YOUR COMPUTER HAS 500 VIRUSES 💀</div>
+                        <div class="fake-ad">🎮 PLAY FREE ONLINE GAMES NOW 🎮</div>
+                        <div class="fake-ad">💎 MAKE $5000/DAY FROM HOME 💎</div>
+                        <div class="fake-ad">🌈 DOWNLOAD MORE RAM TODAY 🌈</div>
+                        <div class="fake-ad">🍕 HOT SINGLES IN YOUR AREA 🍕</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">📖 GUESTBOOK</div>
+                    <div class="guestbook-entry">
+                        <span class="guest-name">xX_DonutLover_Xx</span><br>
+                        <span class="guest-date">2003-07-15</span><br>
+                        <span class="guest-msg">cool site!!!1! 🍩</span>
+                    </div>
+                    <div class="guestbook-entry">
+                        <span class="guest-name">NanoMaster69</span><br>
+                        <span class="guest-date">2004-02-30</span><br>
+                        <span class="guest-msg">nano 4 lyfe</span>
+                    </div>
+                    <div class="guestbook-entry">
+                        <span class="guest-name">Michael</span><br>
+                        <span class="guest-date">2005-01-01</span><br>
+                        <span class="guest-msg">why is there an error page lol</span>
+                    </div>
+                    <div class="guestbook-entry">
+                        <span class="guest-name">Anonymous</span><br>
+                        <span class="guest-date">2006-06-06</span><br>
+                        <span class="guest-msg">the rainbow hurts my eyes</span>
+                    </div>
+                    <button class="guestbook-btn" onclick="alert('Guestbook is broken lol. Sign it in your heart ❤️')">SIGN MY GUESTBOOK</button>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">🔗 LINKS</div>
+                    <ul class="link-list">
+                        <li><a href="https://github.com/potteddonut/crappy-nano" target="_blank">🍝 crappy-nano repo</a></li>
+                        <li><a href="/404.html">💥 the error page</a></li>
+                        <li><a href="https://www.w3schools.com" target="_blank">📚 learn html (i did)</a></li>
+                        <li><a href="javascript:void(0)" onclick="alert('404: Link not found 😎')">💀 dead link</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-box rainbow-border animated-bg" style="margin-top: 15px;">
+                    <div class="sidebar-title">📷 LIVE WEBCAM</div>
+                    <div class="fake-webcam">
+                        <div class="webcam-static"></div>
+                        <div class="webcam-text">WEBCAM OFFLINE</div>
+                        <div class="webcam-text">(never had one lol)</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">🎵 NOW PLAYING</div>
+                    <div class="music-player">
+                        <div class="now-playing">♪ Never Gonna Give You Up - Rick Astley ♪</div>
+                        <div class="player-controls">
+                            <button class="player-btn" onclick="alert('🎵 *rickroll intensifies* 🎵')">▶ PLAY</button>
+                            <button class="player-btn">⏸ PAUSE</button>
+                            <button class="player-btn" onclick="alert('Volume: MAX 🔊🔊🔊')">🔊 VOL</button>
+                        </div>
+                        <div class="visualizer">
+                            <span class="bar" style="--h: 0"></span>
+                            <span class="bar" style="--h: 30"></span>
+                            <span class="bar" style="--h: 60"></span>
+                            <span class="bar" style="--h: 90"></span>
+                            <span class="bar" style="--h: 120"></span>
+                            <span class="bar" style="--h: 150"></span>
+                            <span class="bar" style="--h: 180"></span>
+                            <span class="bar" style="--h: 210"></span>
+                            <span class="bar" style="--h: 240"></span>
+                            <span class="bar" style="--h: 270"></span>
+                            <span class="bar" style="--h: 300"></span>
+                            <span class="bar" style="--h: 330"></span>
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td class="main-content" valign="top">
+                <div id="header" class="content-box rainbow-border animated-bg">
+                    <div class="box-header">
+                        <h1 class="rainbow-title">🌈 hello gang. 🌈</h1>
+                        <div class="subtitle">dis my webpage.</div>
+                        <div class="subtitle">no there is nothing here yet.</div>
+                    </div>
+                    <div class="header-decor">
+                        <div>🎉 🎊 🎉 🎊 🎉 WOW YOU'RE HERE 🎉 🎊 🎉 🎊 🎉</div>
+                    </div>
+                </div>
+
+                <div id="questions" class="content-box rainbow-border" style="margin-top: 20px;">
+                    <div class="box-header">
+                        <h2 class="rainbow-text">❓ q&a section ❓</h2>
+                    </div>
+                    
+                    <div class="qa-pair">
+                        <div class="question-box animated-bg rainbow-border">
+                            <u><p class="question-text">why is there nothing on this site</p></u>
+                        </div>
+                        <div class="answer-area">
+                            <button class="reveal rainbow-btn" id="emptysite" onclick="revealText(this.id);">👆 CLICK ME FOR ANSWER 👆</button>
+                            <p id="emptysite-answer" class="answer-text rainbow-text"></p>
+                        </div>
+                    </div>
+
+                    <div class="qa-pair" style="margin-top: 15px;">
+                        <div class="question-box animated-bg rainbow-border">
+                            <u><p class="question-text">why is the background a goofy rainbow?</p></u>
+                        </div>
+                        <div class="answer-area">
+                            <button class="reveal rainbow-btn" id="bgcolour" onclick="revealText(this.id);">👆 CLICK ME FOR ANSWER 👆</button>
+                            <p id="bgcolour-answer" class="answer-text rainbow-text"></p>
+                        </div>
+                    </div>
+
+                    <div class="qa-pair" style="margin-top: 15px;">
+                        <div class="question-box animated-bg rainbow-border">
+                            <u><p class="question-text">where is the error page i am too lazy to change the address but i want to see michael</p></u>
+                        </div>
+                        <div class="answer-area">
+                            <button class="reveal rainbow-btn" id="where404" onclick="revealText(this.id);">👆 CLICK ME FOR ANSWER 👆</button>
+                            <p id="where404-answer" class="answer-text rainbow-text"></p>
+                        </div>
+                    </div>
+
+                    <div class="section-footer">
+                        <div>💡 PRO TIP: CLICK ALL THE BUTTONS THEY'RE FUN 💡</div>
+                    </div>
+                </div>
+
+                <div id="projects" class="content-box rainbow-border" style="margin-top: 20px;">
+                    <div class="box-header">
+                        <h2 class="rainbow-text">💻 oh great donut what are you currently working on 💻</h2>
+                    </div>
+
+                    <div class="project-card rainbow-border animated-bg">
+                        <h3 class="project-title">🍝 crappy-nano 🍝</h3>
+                        <p class="project-desc">remember when we had to use the nano text editor at some point?</p>
+                        
+                        <ul class="project-list">
+                            <li>yes i decided to reinvent the wheel</li>
+                            <li>yes i regret it</li>
+                            <li>yes i am struggling trying to do it</li>
+                        </ul>
+
+                        <p class="project-desc">this is what i have so far:</p>
+                        
+                        <div class="video-container rainbow-border">
+                            <video controls autoplay loop id="crappy-nano" class="rainbow-border">
+                                <source src="img/crappy-nano.mp4" type="video/mp4" />
+                                yo the browser ure on is preventing this video from loading its not my fault
+                            </video>
+                            <div class="video-caption">🎬 MASTERPIECE IN PROGRESS 🎬</div>
+                        </div>
+
+                        <p class="project-link">
+                            this project's github repository can be found 
+                            <a target="_blank" href="https://github.com/potteddonut/crappy-nano" class="rainbow-link">👉 HERE 👈</a>.
+                            <br /><em class="rainbow-text">you like spaghetti or somethin?</em>
+                        </p>
+                    </div>
+
+                    <div class="section-footer animated-bg rainbow-border">
+                        <div>🚀 MORE PROJECTS COMING SOON™ 🚀</div>
+                    </div>
+                </div>
+
+                <div class="content-box rainbow-border animated-bg" style="margin-top: 20px;">
+                    <div class="center">
+                        <div class="ascii-art">
+                            <pre class="rainbow-text">
+        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+        █  THANKS FOR VISITING!!!!!!!!!!  █
+        █  COME BACK SOON (or don't idc)  █
+        █  MADE WITH 💕 AND BAD CODE      █
+        ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+                            </pre>
+                        </div>
+                        <div style="margin-top: 10px;">
+                            <img src="https://www.gstatic.com/webp/gallery/1.webp" alt="under construction" style="width: 200px; border: 3px dashed #f0f;" onerror="this.style.display='none'">
+                            <br>
+                            <span>🚧 THIS SITE IS FOREVER UNDER CONSTRUCTION 🚧</span>
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td class="sidebar" valign="top">
+                <div class="sidebar-box rainbow-border animated-bg">
+                    <div class="sidebar-title">💭 RANDOM THOUGHT</div>
+                    <div class="quote-box" style="max-height: 80px; overflow-y: auto;">
+                            <p class="quote">"code is like humor. when you have to explain it, it's bad."</p>
+                            <p class="quote">- cory house (probably)</p>
+                            <p class="quote">"i have no idea what i'm doing"</p>
+                            <p class="quote">- me, every day</p>
+                            <p class="quote">"semicolons are optional in js"</p>
+                            <p class="quote">- dangerous lie</p>
+                            <p class="quote">"it works on my machine"</p>
+                            <p class="quote">- every dev ever</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">🌤️ WEATHER</div>
+                    <div class="center">
+                        <div class="weather-display">
+                            <span class="temp">404°F</span>
+                            <br>
+                            <span class="condition">ERROR: LOCATION NOT FOUND</span>
+                        </div>
+                        <div class="weather-icon">
+                            <pre>
+      .--.
+   .-(    )-.
+  (___.__.__)
+    ☁️🌩️☁️
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border animated-bg" style="margin-top: 15px;">
+                    <div class="sidebar-title">📊 POLL</div>
+                    <p class="poll-question">favorite color?</p>
+                    <div class="poll-options">
+                        <label class="poll-option"><input type="radio" name="poll" value="red"> 🔴 RED</label>
+                        <label class="poll-option"><input type="radio" name="poll" value="blue"> 🔵 BLUE</label>
+                        <label class="poll-option"><input type="radio" name="poll" value="green"> 🟢 GREEN</label>
+                        <label class="poll-option"><input type="radio" name="poll" value="rainbow" checked> 🌈 RAINBOW</label>
+                        <label class="poll-option"><input type="radio" name="poll" value="transparent"> 👻 TRANSPARENT</label>
+                    </div>
+                    <button class="poll-btn rainbow-btn" onclick="alert('Thanks for voting! Results: 100% RAINBOW 🌈')">VOTE</button>
+                    <div class="poll-result">CURRENT WINNER: 🌈 RAINBOW (∞ votes)</div>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">🏅 BADGES</div>
+                    <div class="center badge-container">
+                        <div class="badge">🏆 BEST WEBSITE 2003</div>
+                        <div class="badge">🌈 MOST RAINBOWS</div>
+                        <div class="badge">🍩 DONUT APPROVED</div>
+                        <div class="badge">💀 VALID HTML 4.01</div>
+                        <div class="badge">🚫 NO CSS FRAMEWORKS</div>
+                        <div class="badge">🧠 BRAIN NOT INCLUDED</div>
+                        <div class="badge">✨ HAND CODED</div>
+                        <div class="badge">💾 100% DIV FREE* (*lies)</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border animated-bg" style="margin-top: 15px;">
+                    <div class="sidebar-title">📈 TRAFFIC</div>
+                    <div class="center">
+                        <div class="hit-counter">
+                            <span class="counter-digit">0</span>
+                            <span class="counter-digit">0</span>
+                            <span class="counter-digit">1</span>
+                            <span class="counter-digit">3</span>
+                            <span class="counter-digit">3</span>
+                            <span class="counter-digit">7</span>
+                        </div>
+                        <div class="counter-label">HITS SINCE 1999 (fake)</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
+                    <div class="sidebar-title">📧 CONTACT</div>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Email sent! (not really lol)')">
+                        <input type="text" placeholder="your name" class="form-input rainbow-border">
+                        <input type="email" placeholder="email@aol.com" class="form-input rainbow-border">
+                        <textarea placeholder="message..." class="form-input rainbow-border" rows="3"></textarea>
+                        <button type="submit" class="form-submit rainbow-btn">SEND 📨</button>
+                    </form>
+                    <p class="small-text center" style="margin-top: 10px;">
+                        or yell into the void:<br>
+                        <a href="mailto:fake@email.invalid">fake@email.invalid</a>
+                    </p>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <table class="full-width footer-table rainbow-border animated-bg" cellpadding="10" cellspacing="0">
+        <tr>
+            <td class="center">
+                <div class="footer-content">
+                    <div class="footer-marquee">
+                        🌈🌈🌈 THANKS FOR VISITING POTTEDDONUT'S HOMEPAGE 🌈🌈🌈
+                    </div>
+                    <div class="footer-links">
+                        <a href="#header" class="footer-link">TOP</a> |
+                        <a href="https://github.com/potteddonut" target="_blank" class="footer-link">GITHUB</a> |
+                        <a href="/404.html" class="footer-link">ERROR PAGE</a> |
+                        <a href="javascript:void(0)" onclick="alert('No sitemap exists 😎')" class="footer-link">SITEMAP</a> |
+                        <a href="javascript:void(0)" onclick="alert('Privacy policy: we steal your cookies 🍪')" class="footer-link">PRIVACY</a>
+                    </div>
+                    <div class="footer-badges">
+                        <img src="https://www.w3.org/Icons/valid-html401" alt="Valid HTML 4.01!" style="border:0;width:88px;height:31px" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2288%22 height=%2231%22><text x=%2244%22 y=%2218%22 text-anchor=%22middle%22 fill=%22%23f0f%22 font-size=%2210%22>VALID HTML</text></svg>'">
+                        <img src="https://www.w3.org/Icons/valid-css" alt="Valid CSS!" style="border:0;width:88px;height:31px" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2288%22 height=%2231%22><text x=%2244%22 y=%2218%22 text-anchor=%22middle%22 fill=%22%230ff%22 font-size=%2210%22>VALID CSS</text></svg>'">
+                        <img src="https://web.archive.org/web/2000*/https://www.netcompat.com/images/best_ie.gif" alt="Best viewed with Internet Explorer" style="border:0;width:88px;height:31px" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2288%22 height=%2231%22><text x=%2244%22 y=%2218%22 text-anchor=%22middle%22 fill=%22%23ff0%22 font-size=%228%22>BEST IN IE6</text></svg>'">
+                    </div>
+                    <div class="copyright">
+                        © 2003-2026 potteddonut | all rights reversed | made with notepad.exe | 
+                        <span class="rainbow-text">🍩</span>
+                    </div>
+                    <div class="footer-decor">
+                        <pre class="rainbow-text">
+        ♪♪♪ ♫♫♫ ♪♪♪ ♫♫♫ ♪♪♪
+        (website noises)
+        ♫♫♫ ♪♪♪ ♫♫♫ ♪♪♪ ♫♫♫
+                        </pre>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+</body>
 </html>
