@@ -54,6 +54,60 @@
             }
         }
         
+        // donut.c style spinning 3D ASCII donut
+        (function() {
+            const canvas = document.getElementById('donut-canvas');
+            if (!canvas) return;
+            
+            const width = 40;
+            const height = 22;
+            const chars = '.,-~:;=!*#$@';
+            
+            let A = 0, B = 0;
+            
+            function render() {
+                const z = new Array(width * height).fill(0);
+                const b = new Array(width * height).fill(' ');
+                
+                for (let j = 0; j < 6.28; j += 0.07) {
+                    const ct = Math.cos(j);
+                    const st = Math.sin(j);
+                    for (let i = 0; i < 6.28; i += 0.02) {
+                        const sp = Math.sin(i);
+                        const cp = Math.cos(i);
+                        const h = ct + 2;
+                        const D = 1 / (sp * h * Math.sin(A) + st * Math.cos(A) + 5);
+                        const t = sp * h * Math.cos(A) - st * Math.sin(A);
+                        
+                        const x = Math.floor(width / 2 + 30 * D * (cp * h * Math.cos(B) - t * Math.sin(B)));
+                        const y = Math.floor(height / 2 + 15 * D * (cp * h * Math.sin(B) + t * Math.cos(B)));
+                        const o = x + width * y;
+                        const N = Math.floor(8 * ((st * Math.sin(A) - sp * ct * Math.cos(A)) * Math.cos(B) - sp * ct * Math.sin(A) - st * Math.cos(A) - cp * ct * Math.sin(B)));
+                        
+                        if (y >= 0 && y < height && x >= 0 && x < width && D > z[o]) {
+                            z[o] = D;
+                            b[o] = chars[N > 0 ? N : 0];
+                        }
+                    }
+                }
+                
+                let frame = '';
+                for (let k = 0; k < width * height; k++) {
+                    frame += k % width ? b[k] : '\n' + b[k];
+                }
+                canvas.textContent = frame;
+            }
+            
+            function animate() {
+                render();
+                A += 0.04;
+                B += 0.02;
+                requestAnimationFrame(animate);
+            }
+            
+            animate();
+        })();
+        
         document.addEventListener('DOMContentLoaded', function() {
             const title = document.querySelector('.rainbow-title');
             if (title) {
@@ -126,16 +180,7 @@
                 <div class="sidebar-box rainbow-border" style="margin-top: 15px;">
                     <div class="sidebar-title">👤 ABOUT ME</div>
                     <div class="center" style="margin: 10px 0;">
-                        <div class="ascii-donut">
-                            <pre>
-      .--.
-     /    \
-    |  @@  |
-    |      |
-     \____/
-      🍩
-                            </pre>
-                        </div>
+                        <pre id="donut-canvas" class="donut-canvas" style="font-family: 'Courier New', Courier, monospace; font-size: 8px; line-height: 1.1; letter-spacing: 0; white-space: pre; color: #ff6fa2; text-shadow: 0 0 5px #ff6fa2, 0 0 10px #ff6fa2; background: transparent; margin: 0;"></pre>
                     </div>
                     <p class="small-text">hi im donut</p>
                     <p class="small-text">i write bad code</p>
